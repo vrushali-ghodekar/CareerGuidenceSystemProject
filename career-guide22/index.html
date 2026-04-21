@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Guide System — Choose Your Right Path</title>
+
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       PRELOADER
+  ══════════════════════════════════════ -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-logo">CGS</div>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+      <p class="preloader-text">Loading your career compass…</p>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       STICKY NAVBAR
+  ══════════════════════════════════════ -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo" aria-label="Career Guide System Home">
+        <span class="logo-icon"><i class="fas fa-compass"></i></span>
+        <span class="logo-text">Career<em>Guide</em></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#home"     class="nav-link active">Home</a></li>
+        <li><a href="#courses"  class="nav-link">Courses</a></li>
+        <li><a href="#guidance" class="nav-link">Guidance</a></li>
+        <li><a href="#pricing"  class="nav-link">Pricing</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Right Controls -->
+      <div class="nav-controls">
+        <!-- Search Bar -->
+        <div class="search-wrapper" id="searchWrapper">
+          <input type="text" id="searchInput" placeholder="Search courses…" aria-label="Search courses" autocomplete="off" />
+          <button id="searchBtn" aria-label="Search"><i class="fas fa-search"></i></button>
+          <div id="searchResults" class="search-dropdown" role="listbox" aria-label="Search results"></div>
+        </div>
+
+        <!-- Dark Mode Toggle -->
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+
+        <!-- Hamburger (mobile) -->
+        <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#home"     class="nav-link" onclick="closeMobileMenu()">Home</a></li>
+        <li><a href="#courses"  class="nav-link" onclick="closeMobileMenu()">Courses</a></li>
+        <li><a href="#guidance" class="nav-link" onclick="closeMobileMenu()">Guidance</a></li>
+        <li><a href="#pricing"  class="nav-link" onclick="closeMobileMenu()">Pricing</a></li>
+        <li><a href="#contact"  class="nav-link" onclick="closeMobileMenu()">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════
+       HERO SECTION
+  ══════════════════════════════════════ -->
+  <section id="home" class="hero">
+    <!-- Animated Background -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-gradient"></div>
+      <div class="hero-grid"></div>
+      <!-- Floating orbs -->
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <!-- Floating icons -->
+      <div class="float-icon fi-1"><i class="fas fa-graduation-cap"></i></div>
+      <div class="float-icon fi-2"><i class="fas fa-flask"></i></div>
+      <div class="float-icon fi-3"><i class="fas fa-laptop-code"></i></div>
+      <div class="float-icon fi-4"><i class="fas fa-briefcase"></i></div>
+      <div class="float-icon fi-5"><i class="fas fa-stethoscope"></i></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">🎓 India's #1 Career Guidance Platform</div>
+      <h1 class="hero-title reveal-up">
+        Career Guide<br />
+        <span class="gradient-text">System</span>
+      </h1>
+      <p class="hero-tagline reveal-up">Choose Your Right Career Path</p>
+      <p class="hero-sub reveal-up">
+        Explore 500+ courses across Engineering, Medical, IT, Government &amp; Business.
+        Get personalised guidance and build the future you deserve.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#courses" class="btn btn-primary ripple">
+          <i class="fas fa-rocket"></i> Explore Courses
+        </a>
+        <a href="#guidance" class="btn btn-outline ripple">
+          <i class="fas fa-map-signs"></i> Career Guidance
+        </a>
+      </div>
+      <!-- Stats -->
+      <div class="hero-stats reveal-up">
+        <div class="stat"><span class="stat-num" data-target="500">0</span><span>+</span><p>Courses</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="50000">0</span><span>+</span><p>Students</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="200">0</span><span>+</span><p>Institutes</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="98">0</span><span>%</span><p>Success Rate</p></div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       COURSES SECTION
+  ══════════════════════════════════════ -->
+  <section id="courses" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">📚 Explore</span>
+        <h2 class="section-title">Career <span class="gradient-text">Categories</span></h2>
+        <p class="section-sub">Browse curated career paths designed for India's top opportunities</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="category-tabs reveal-up" role="tablist" aria-label="Course categories">
+        <button class="tab-btn active" data-cat="all"        role="tab" aria-selected="true">All</button>
+        <button class="tab-btn"        data-cat="engineering" role="tab">Engineering</button>
+        <button class="tab-btn"        data-cat="medical"     role="tab">Medical</button>
+        <button class="tab-btn"        data-cat="it"          role="tab">IT &amp; Software</button>
+        <button class="tab-btn"        data-cat="government"  role="tab">Govt. Jobs</button>
+        <button class="tab-btn"        data-cat="business"    role="tab">Business</button>
+      </div>
+
+      <!-- Course Cards Grid -->
+      <div class="courses-grid" id="coursesGrid" role="tabpanel">
+        <!-- Dynamically injected via JS -->
+        <div class="grid-loader"><i class="fas fa-spinner fa-spin"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       COURSE DETAIL MODAL (AJAX-powered)
+  ══════════════════════════════════════ -->
+  <div id="courseModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div id="modalContent"><!-- Filled by AJAX --></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       GUIDANCE SECTION
+  ══════════════════════════════════════ -->
+  <section id="guidance" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">🧭 Guidance</span>
+        <h2 class="section-title">Career <span class="gradient-text">Roadmaps</span></h2>
+        <p class="section-sub">Step-by-step career advice for every academic stage</p>
+      </div>
+
+      <!-- Stage Tabs -->
+      <div class="stage-tabs reveal-up">
+        <button class="stage-btn active" data-stage="tenth">After 10th</button>
+        <button class="stage-btn"        data-stage="twelfth">After 12th</button>
+        <button class="stage-btn"        data-stage="grad">After Graduation</button>
+      </div>
+
+      <!-- Roadmap Visual -->
+      <div id="roadmapContainer" class="roadmap-container reveal-up">
+        <!-- Filled by JS -->
+      </div>
+
+      <!-- Tips Grid -->
+      <div class="tips-grid reveal-up" id="tipsGrid">
+        <!-- Filled by JS -->
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="faq-section reveal-up">
+        <h3 class="faq-heading">Frequently Asked <span class="gradient-text">Questions</span></h3>
+        <div class="faq-list" id="faqList" role="list">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       PRICING SECTION
+  ══════════════════════════════════════ -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">💰 Pricing</span>
+        <h2 class="section-title">Course <span class="gradient-text">Fees</span></h2>
+        <p class="section-sub">Transparent pricing for all career paths — no hidden costs</p>
+      </div>
+
+      <!-- Pricing Filters -->
+      <div class="pricing-filters reveal-up">
+        <label class="filter-label">Filter by Category:</label>
+        <select id="pricingFilter" class="filter-select" aria-label="Filter courses by category">
+          <option value="all">All Categories</option>
+          <option value="engineering">Engineering</option>
+          <option value="medical">Medical</option>
+          <option value="it">IT &amp; Software</option>
+          <option value="government">Government Jobs</option>
+          <option value="business">Business</option>
+        </select>
+        <label class="filter-label">Sort by:</label>
+        <select id="pricingSort" class="filter-select" aria-label="Sort courses">
+          <option value="default">Default</option>
+          <option value="low-high">Fees: Low → High</option>
+          <option value="high-low">Fees: High → Low</option>
+          <option value="duration">Duration</option>
+        </select>
+      </div>
+
+      <!-- Pricing Table -->
+      <div class="pricing-table-wrapper reveal-up">
+        <table class="pricing-table" id="pricingTable" role="grid" aria-label="Course pricing table">
+          <thead>
+            <tr>
+              <th scope="col">Course Name</th>
+              <th scope="col">Category</th>
+              <th scope="col">Duration</th>
+              <th scope="col">Fees Range (₹)</th>
+              <th scope="col">Action</th>
+            </tr>
+          </thead>
+          <tbody id="pricingBody">
+            <!-- Filled by JS -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CONTACT SECTION
+  ══════════════════════════════════════ -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">✉️ Contact</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-sub">Have questions? Our career counsellors are ready to help you</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Info Panel -->
+        <div class="contact-info reveal-left">
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Our Office</h4>
+              <p>123, Education Hub, Pune, Maharashtra 411001</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email Us</h4>
+              <p>hello@careerguide.in</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Mon – Sat: 9 AM – 6 PM</p>
+            </div>
+          </div>
+          <!-- Social Links -->
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper reveal-right">
+          <form id="contactForm" class="contact-form" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Full Name <span aria-hidden="true">*</span></label>
+                <div class="input-wrap">
+                  <i class="fas fa-user"></i>
+                  <input type="text" id="contactName" name="name" placeholder="Your full name" required autocomplete="name" />
+                </div>
+                <span class="field-error" id="nameError" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email Address <span aria-hidden="true">*</span></label>
+                <div class="input-wrap">
+                  <i class="fas fa-envelope"></i>
+                  <input type="email" id="contactEmail" name="email" placeholder="you@email.com" required autocomplete="email" />
+                </div>
+                <span class="field-error" id="emailError" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactPhone">Phone Number <span aria-hidden="true">*</span></label>
+              <div class="input-wrap">
+                <i class="fas fa-phone"></i>
+                <input type="tel" id="contactPhone" name="phone" placeholder="+91 XXXXX XXXXX" required autocomplete="tel" />
+              </div>
+              <span class="field-error" id="phoneError" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Your Message <span aria-hidden="true">*</span></label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fas fa-comment-alt"></i>
+                <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us about your career queries…" required></textarea>
+              </div>
+              <span class="field-error" id="messageError" role="alert" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full ripple" id="submitBtn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+
+            <!-- Success / Error Message -->
+            <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-icon"><i class="fas fa-compass"></i></span>
+            <span class="logo-text">Career<em>Guide</em></span>
+          </a>
+          <p>Empowering India's youth with the right career direction since 2020.</p>
+        </div>
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#guidance">Guidance</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Categories</h5>
+          <ul>
+            <li><a href="#courses">Engineering</a></li>
+            <li><a href="#courses">Medical</a></li>
+            <li><a href="#courses">IT &amp; Software</a></li>
+            <li><a href="#courses">Government Jobs</a></li>
+            <li><a href="#courses">Business</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Support</h5>
+          <ul>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#guidance">Career FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Career Guide System. Made with <i class="fas fa-heart"></i> in India.</p>
+        <p>Designed for students, by educators.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/ajax.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
